@@ -1,0 +1,21 @@
+{
+  "regression_mae": 6.8307665745208705,
+  "regression_rmse": 8.399150268681574,
+  "regression_r2": 0.4723813124891981,
+  "classification_accuracy": 0.759375,
+  "classification_confusion_matrix": [
+    [
+      85,
+      38
+    ],
+    [
+      39,
+      158
+    ]
+  ],
+  "class_counts": {
+    "Pass": 986,
+    "Fail": 614
+  }
+}
+NOTE: Metrics are from a synthetic educational dataset and are demonstration-only.
