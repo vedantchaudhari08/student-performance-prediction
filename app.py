@@ -16,8 +16,8 @@ st.set_page_config(page_title="Student Performance Predictor", page_icon="🎓",
 st.title("🎓 Student Performance Prediction System")
 st.write("Predict an expected exam score with regression and a Pass/Fail outcome with classification.")
 
-reg_path = ROOT / "models" / "regression_model.joblib"
-clf_path = ROOT / "models" / "classification_model.joblib"
+reg_path = ROOT / "regression_model.joblib"
+clf_path = ROOT / "classification_model.joblib"
 if not reg_path.exists() or not clf_path.exists():
     st.error("Model files are missing. Keep the models folder beside app.py.")
     st.stop()
